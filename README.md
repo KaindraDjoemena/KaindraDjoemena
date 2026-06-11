@@ -6,6 +6,7 @@
 ## Graphics & Engine Dev
 - [PeanutCracker](https://github.com/KaindraDjoemena/PeanutCracker) : Real-Time OpenGL Renderer (PBR, dynamic lighting, shadow mapping, localized environment maps for reflections)
 - [Aguera-Multiscattering-IBL](https://github.com/KaindraDjoemena/aguera-multiscattering-ibl) : OpenGL implementation of Aguera's paper
+- [Translucency Maps for Subsurface Scattering](https://github.com/KaindraDjoemena/TranslucencyMapSSS)
 
 ## Emulation
 - [Cherry6502](https://github.com/KaindraDjoemena/cherry6502) : MOS 6502 emulator
