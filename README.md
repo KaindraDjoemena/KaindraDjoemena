@@ -3,10 +3,11 @@
 - [WRISC-V](https://github.com/KaindraDjoemena/WRISC-V) : RISC-V emulator, currently working towards RV32G
 
 # Previous Projects:
-## Graphics & Engine Dev
+## Graphics Programming
 - [PeanutCracker](https://github.com/KaindraDjoemena/PeanutCracker) : Real-Time OpenGL Renderer (PBR, dynamic lighting, shadow mapping, localized environment maps for reflections)
-- [Aguera-Multiscattering-IBL](https://github.com/KaindraDjoemena/aguera-multiscattering-ibl) : OpenGL implementation of Aguera's paper
+- [Aguera-Multiscattering-IBL](https://github.com/KaindraDjoemena/aguera-multiscattering-ibl)
 - [Translucency Maps for Subsurface Scattering](https://github.com/KaindraDjoemena/TranslucencyMapSSS)
+- [Bilateral Soft Shadow Denoising with Stochastic PCSS](https://github.com/KaindraDjoemena/denoised-stochastic-pcss)
 
 ## Emulation
 - [Cherry6502](https://github.com/KaindraDjoemena/cherry6502) : MOS 6502 emulator
