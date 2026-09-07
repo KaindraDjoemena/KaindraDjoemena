@@ -1,6 +1,7 @@
 # Projects I'm Working On:
 - [Bolero](https://github.com/KaindraDjoemena/Bolero) : OpenGL graphics test bench
 - [WRISC-V](https://github.com/KaindraDjoemena/WRISC-V) : RISC-V emulator, currently working towards RV32G
+- [sonmi](https://github.com/KaindraDjoemena/sonmi) : Agent driven IoT planting system
 
 # Previous Projects:
 ## Graphics Programming
